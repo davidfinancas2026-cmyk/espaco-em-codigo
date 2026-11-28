@@ -319,6 +319,90 @@
       "raio": 0.15,
       "cor": "#4444ff",
       "mostrar": [["H1.3", "H1.fim"]]
+    },
+    "apoiar": {
+      "tipo": "bola",
+      "pos": [-2, 1, 2],
+      "raio": 0.1,
+      "cor": "#ff8888",
+      "mostrar": [["C3", "C3.fim"]]
+    },
+    "enterrar": {
+      "tipo": "bola",
+      "pos": [0, 1, 2],
+      "raio": 0.1,
+      "cor": "#88ff88",
+      "mostrar": [["C3.2", "C3.fim"]]
+    },
+    "forca": {
+      "tipo": "bola",
+      "pos": [2, 1, 2],
+      "raio": 0.1,
+      "cor": "#ffd700",
+      "mostrar": [["C4.3", "C4.fim"]]
+    },
+    "forma": {
+      "tipo": "bola",
+      "pos": [-2, 2, 0],
+      "raio": 0.1,
+      "cor": "#8888ff",
+      "mostrar": [["D1", "D1.fim"]]
+    },
+    "aco": {
+      "tipo": "bola",
+      "pos": [0, 1.5, -2.5],
+      "raio": 0.1,
+      "cor": "#cccccc",
+      "mostrar": [["E2", "E2.fim"]]
+    },
+    "tranca": {
+      "tipo": "bola",
+      "pos": [0.5, 0.5, -1.5],
+      "raio": 0.1,
+      "cor": "#ff4444",
+      "mostrar": [["E3.2", "E3.fim"]]
+    },
+    "teste": {
+      "tipo": "bola",
+      "pos": [-3, 1, 0],
+      "raio": 0.1,
+      "cor": "#ff8800",
+      "mostrar": [["F1", "F1.fim"]]
+    },
+    "impacto": {
+      "tipo": "bola",
+      "pos": [1, 0.5, -1.5],
+      "raio": 0.1,
+      "cor": "#ff0000",
+      "mostrar": [["F1.3", "F1.fim"]]
+    },
+    "semFuro": {
+      "tipo": "bola",
+      "pos": [1.02, 0, -2],
+      "raio": 0.1,
+      "cor": "#00ff88",
+      "mostrar": [["F2.2", "F2.fim"]]
+    },
+    "ventilacao": {
+      "tipo": "bola",
+      "pos": [-1, 1.2, -2],
+      "raio": 0.1,
+      "cor": "#4444ff",
+      "mostrar": [["G1", "G1.fim"]]
+    },
+    "semAr": {
+      "tipo": "bola",
+      "pos": [-1.2, 1.5, -2],
+      "raio": 0.1,
+      "cor": "#ff4444",
+      "mostrar": [["G1.2", "G1.fim"]]
+    },
+    "semBomba": {
+      "tipo": "bola",
+      "pos": [0, 1.5, -2.5],
+      "raio": 0.1,
+      "cor": "#888888",
+      "mostrar": [["G3.2", "G3.fim"]]
     }
   },
   "planos": [
