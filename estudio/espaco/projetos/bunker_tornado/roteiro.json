@@ -1,0 +1,185 @@
+{
+  "titulo": "Como construir um bunker que sobrevive a um tornado",
+  "pergunta_mae": "O que faz um bunker aguentar um tornado EF5?",
+  "fontes": [
+    "FEMA P-361: Safe Rooms for Tornadoes and Hurricanes (2021)",
+    "ICC 500 Standard for Storm Shelters (2020)",
+    "Texas Tech Wind Science: Debris impact testing at 250 mph",
+    "NOAA: Enhanced Fujita Scale - EF5 winds > 200 mph (320 km/h)"
+  ],
+  "voz_guida": {
+    "mac": "Luciana",
+    "taxa": 185
+  },
+  "falas": [
+    {
+      "id": "A1",
+      "pausa": 0.3,
+      "pedacos": [
+        "Imagine um vento|tornado",
+        "a trezentos quilômetros por hora|tornado,terra"
+      ]
+    },
+    {
+      "id": "A2",
+      "pausa": 0.35,
+      "pedacos": [
+        "Ele não empurra|setaVento",
+        "ele *arranca*|setaArranca"
+      ]
+    },
+    {
+      "id": "B1",
+      "pausa": 0.3,
+      "pedacos": [
+        "A maioria das casas|terra,casa",
+        "não foi feita pra isso|casa"
+      ]
+    },
+    {
+      "id": "B2",
+      "pausa": 0.3,
+      "pedacos": [
+        "O telhado vai primeiro|telhado",
+        "depois as paredes|paredes",
+        "e o que sobra vira projétil|projetil"
+      ]
+    },
+    {
+      "id": "C1",
+      "pausa": 0.35,
+      "pedacos": [
+        "Mas um bunker *bem feito*|bunker",
+        "segue três regras|regra1,regra2,regra3"
+      ]
+    },
+    {
+      "id": "C2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Regra um: *ancoragem*|ancoragem",
+        "cada parede presa no chão|ancoragem,terra"
+      ]
+    },
+    {
+      "id": "C3",
+      "pausa": 0.3,
+      "pedacos": [
+        "Não basta apoiar|apoiar",
+        "tem que *enterrar*|enterrar"
+      ]
+    },
+    {
+      "id": "C4",
+      "pausa": 0.35,
+      "pedacos": [
+        "Viga de aço a cada sessenta centímetros|vigas",
+        "concreto armado trinta centímetros|concreto",
+        "isso aguenta *duzentos e cinquenta* mil newtons|forca"
+      ]
+    },
+    {
+      "id": "D1",
+      "pausa": 0.3,
+      "pedacos": [
+        "Regra dois: *forma*|forma",
+        "canto vivo rasga o vento|cantoVivo",
+        "arredondado *desvia*|arredondado"
+      ]
+    },
+    {
+      "id": "D2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Cúpula hemisférica|cupula",
+        "pressão cai quarenta por cento|pressao"
+      ]
+    },
+    {
+      "id": "E1",
+      "pausa": 0.35,
+      "pedacos": [
+        "Regra três: a *porta*|porta",
+        "o elo mais fraco|porta"
+      ]
+    },
+    {
+      "id": "E2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Aço sólido|aco",
+        "três travas|travas",
+        "abre *para fora*|abreFora"
+      ]
+    },
+    {
+      "id": "E3",
+      "pausa": 0.3,
+      "pedacos": [
+        "Se abre pra dentro|abreDentro",
+        "a pressão te tranca lá dentro|tranca"
+      ]
+    },
+    {
+      "id": "F1",
+      "pausa": 0.35,
+      "pedacos": [
+        "Agora o *teste real*|teste",
+        "cano de aço quinze quilos|projetilTeste",
+        "cem metros por segundo|impacto"
+      ]
+    },
+    {
+      "id": "F2",
+      "pausa": 0.3,
+      "pedacos": [
+        "Equivale a EF5|escalaEF5",
+        "a parede *não fura*|semFuro"
+      ]
+    },
+    {
+      "id": "G1",
+      "pausa": 0.3,
+      "pedacos": [
+        "Mas tem um detalhe|ventilacao",
+        "ar não entra|semAr"
+      ]
+    },
+    {
+      "id": "G2",
+      "pausa": 0.35,
+      "pedacos": [
+        "Ventilação com *válvula de retenção*|valvula",
+        "pressão sobe|pressaoAlta",
+        "ela fecha sozinha|fechaValvula"
+      ]
+    },
+    {
+      "id": "G3",
+      "pausa": 0.3,
+      "pedacos": [
+        "Sem eletricidade|semEnergia",
+        "sem bomba|semBomba",
+        "só física|fisica"
+      ]
+    },
+    {
+      "id": "H1",
+      "pausa": 0.25,
+      "pedacos": [
+        "Três regras|regra1,regra2,regra3",
+        "ancoragem|ancoragem",
+        "forma|forma",
+        "porta|porta"
+      ]
+    },
+    {
+      "id": "Q1",
+      "pausa": 0.2,
+      "pedacos": [
+        "E a sua casa|terra,casa",
+        "aguentaria o teste?|projetilTeste"
+      ]
+    }
+  ]
+}

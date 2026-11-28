@@ -1,0 +1,1707 @@
+{
+ "titulo": "Como construir um bunker que sobrevive a um tornado",
+ "total": 61.573,
+ "linhas": [
+  {
+   "id": "A1",
+   "texto": "Imagine um vento a trezentos quilômetros por hora",
+   "t0": 0.25,
+   "t1": 3.147,
+   "dur": 2.897,
+   "pausa": 0.3,
+   "arquivo": "voz/A1.wav",
+   "pedacos": [
+    {
+     "texto": "Imagine um vento",
+     "bruto": "Imagine um vento",
+     "ouro": [],
+     "ver": [
+      "tornado"
+     ],
+     "t0": 0.27,
+     "t1": 1.242,
+     "palavras": [
+      {
+       "t": "Imagine",
+       "t0": 0.27,
+       "t1": 0.706
+      },
+      {
+       "t": "um",
+       "t0": 0.706,
+       "t1": 0.894
+      },
+      {
+       "t": "vento",
+       "t0": 0.894,
+       "t1": 1.242
+      }
+     ]
+    },
+    {
+     "texto": "a trezentos quilômetros por hora",
+     "bruto": "a trezentos quilômetros por hora",
+     "ouro": [],
+     "ver": [
+      "tornado",
+      "terra"
+     ],
+     "t0": 1.242,
+     "t1": 3.147,
+     "palavras": [
+      {
+       "t": "a",
+       "t0": 1.242,
+       "t1": 1.377
+      },
+      {
+       "t": "trezentos",
+       "t0": 1.377,
+       "t1": 1.94
+      },
+      {
+       "t": "quilômetros",
+       "t0": 1.94,
+       "t1": 2.611
+      },
+      {
+       "t": "por",
+       "t0": 2.611,
+       "t1": 2.852
+      },
+      {
+       "t": "hora",
+       "t0": 2.852,
+       "t1": 3.147
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "texto": "Ele não empurra ele arranca",
+   "t0": 3.447,
+   "t1": 5.033,
+   "dur": 1.586,
+   "pausa": 0.35,
+   "arquivo": "voz/A2.wav",
+   "pedacos": [
+    {
+     "texto": "Ele não empurra",
+     "bruto": "Ele não empurra",
+     "ouro": [],
+     "ver": [
+      "setaVento"
+     ],
+     "t0": 3.467,
+     "t1": 4.357,
+     "palavras": [
+      {
+       "t": "Ele",
+       "t0": 3.467,
+       "t1": 3.681
+      },
+      {
+       "t": "não",
+       "t0": 3.681,
+       "t1": 3.915
+      },
+      {
+       "t": "empurra",
+       "t0": 3.915,
+       "t1": 4.357
+      }
+     ]
+    },
+    {
+     "texto": "ele arranca",
+     "bruto": "ele *arranca*",
+     "ouro": [
+      "arranca"
+     ],
+     "ver": [
+      "setaArranca"
+     ],
+     "t0": 4.357,
+     "t1": 5.033,
+     "palavras": [
+      {
+       "t": "ele",
+       "t0": 4.357,
+       "t1": 4.591
+      },
+      {
+       "t": "arranca",
+       "t0": 4.591,
+       "t1": 5.033
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "texto": "A maioria das casas não foi feita pra isso",
+   "t0": 5.383,
+   "t1": 7.728,
+   "dur": 2.345,
+   "pausa": 0.3,
+   "arquivo": "voz/B1.wav",
+   "pedacos": [
+    {
+     "texto": "A maioria das casas",
+     "bruto": "A maioria das casas",
+     "ouro": [],
+     "ver": [
+      "terra",
+      "casa"
+     ],
+     "t0": 5.403,
+     "t1": 6.469,
+     "palavras": [
+      {
+       "t": "A",
+       "t0": 5.403,
+       "t1": 5.506
+      },
+      {
+       "t": "maioria",
+       "t0": 5.506,
+       "t1": 5.926
+      },
+      {
+       "t": "das",
+       "t0": 5.926,
+       "t1": 6.148
+      },
+      {
+       "t": "casas",
+       "t0": 6.148,
+       "t1": 6.469
+      }
+     ]
+    },
+    {
+     "texto": "não foi feita pra isso",
+     "bruto": "não foi feita pra isso",
+     "ouro": [],
+     "ver": [
+      "casa"
+     ],
+     "t0": 6.469,
+     "t1": 7.728,
+     "palavras": [
+      {
+       "t": "não",
+       "t0": 6.469,
+       "t1": 6.691
+      },
+      {
+       "t": "foi",
+       "t0": 6.691,
+       "t1": 6.913
+      },
+      {
+       "t": "feita",
+       "t0": 6.913,
+       "t1": 7.234
+      },
+      {
+       "t": "pra",
+       "t0": 7.234,
+       "t1": 7.456
+      },
+      {
+       "t": "isso",
+       "t0": 7.456,
+       "t1": 7.728
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "texto": "O telhado vai primeiro depois as paredes e o que sobra vira projétil",
+   "t0": 8.028,
+   "t1": 11.89,
+   "dur": 3.862,
+   "pausa": 0.3,
+   "arquivo": "voz/B2.wav",
+   "pedacos": [
+    {
+     "texto": "O telhado vai primeiro",
+     "bruto": "O telhado vai primeiro",
+     "ouro": [],
+     "ver": [
+      "telhado"
+     ],
+     "t0": 8.048,
+     "t1": 9.307,
+     "palavras": [
+      {
+       "t": "O",
+       "t0": 8.048,
+       "t1": 8.156
+      },
+      {
+       "t": "telhado",
+       "t0": 8.156,
+       "t1": 8.591
+      },
+      {
+       "t": "vai",
+       "t0": 8.591,
+       "t1": 8.821
+      },
+      {
+       "t": "primeiro",
+       "t0": 8.821,
+       "t1": 9.307
+      }
+     ]
+    },
+    {
+     "texto": "depois as paredes",
+     "bruto": "depois as paredes",
+     "ouro": [],
+     "ver": [
+      "paredes"
+     ],
+     "t0": 9.307,
+     "t1": 10.304,
+     "palavras": [
+      {
+       "t": "depois",
+       "t0": 9.307,
+       "t1": 9.69
+      },
+      {
+       "t": "as",
+       "t0": 9.69,
+       "t1": 9.87
+      },
+      {
+       "t": "paredes",
+       "t0": 9.87,
+       "t1": 10.304
+      }
+     ]
+    },
+    {
+     "texto": "e o que sobra vira projétil",
+     "bruto": "e o que sobra vira projétil",
+     "ouro": [],
+     "ver": [
+      "projetil"
+     ],
+     "t0": 10.304,
+     "t1": 11.89,
+     "palavras": [
+      {
+       "t": "e",
+       "t0": 10.304,
+       "t1": 10.432
+      },
+      {
+       "t": "o",
+       "t0": 10.432,
+       "t1": 10.56
+      },
+      {
+       "t": "que",
+       "t0": 10.56,
+       "t1": 10.79
+      },
+      {
+       "t": "sobra",
+       "t0": 10.79,
+       "t1": 11.123
+      },
+      {
+       "t": "vira",
+       "t0": 11.123,
+       "t1": 11.404
+      },
+      {
+       "t": "projétil",
+       "t0": 11.404,
+       "t1": 11.89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "texto": "Mas um bunker bem feito segue três regras",
+   "t0": 12.19,
+   "t1": 14.535,
+   "dur": 2.345,
+   "pausa": 0.35,
+   "arquivo": "voz/C1.wav",
+   "pedacos": [
+    {
+     "texto": "Mas um bunker bem feito",
+     "bruto": "Mas um bunker *bem feito*",
+     "ouro": [
+      "bem feito"
+     ],
+     "ver": [
+      "bunker"
+     ],
+     "t0": 12.21,
+     "t1": 13.541,
+     "palavras": [
+      {
+       "t": "Mas",
+       "t0": 12.21,
+       "t1": 12.419
+      },
+      {
+       "t": "um",
+       "t0": 12.419,
+       "t1": 12.598
+      },
+      {
+       "t": "bunker",
+       "t0": 12.598,
+       "t1": 12.98
+      },
+      {
+       "t": "bem",
+       "t0": 12.98,
+       "t1": 13.21
+      },
+      {
+       "t": "feito",
+       "t0": 13.21,
+       "t1": 13.541
+      }
+     ]
+    },
+    {
+     "texto": "segue três regras",
+     "bruto": "segue três regras",
+     "ouro": [],
+     "ver": [
+      "regra1",
+      "regra2",
+      "regra3"
+     ],
+     "t0": 13.541,
+     "t1": 14.535,
+     "palavras": [
+      {
+       "t": "segue",
+       "t0": 13.541,
+       "t1": 13.872
+      },
+      {
+       "t": "três",
+       "t0": 13.872,
+       "t1": 14.153
+      },
+      {
+       "t": "regras",
+       "t0": 14.153,
+       "t1": 14.535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "texto": "Regra um: ancoragem cada parede presa no chão",
+   "t0": 14.885,
+   "t1": 17.506,
+   "dur": 2.621,
+   "pausa": 0.3,
+   "arquivo": "voz/C2.wav",
+   "pedacos": [
+    {
+     "texto": "Regra um: ancoragem",
+     "bruto": "Regra um: *ancoragem*",
+     "ouro": [
+      "ancoragem"
+     ],
+     "ver": [
+      "ancoragem"
+     ],
+     "t0": 14.905,
+     "t1": 16.083,
+     "palavras": [
+      {
+       "t": "Regra",
+       "t0": 14.905,
+       "t1": 15.21
+      },
+      {
+       "t": "um:",
+       "t0": 15.21,
+       "t1": 15.559
+      },
+      {
+       "t": "ancoragem",
+       "t0": 15.559,
+       "t1": 16.083
+      }
+     ]
+    },
+    {
+     "texto": "cada parede presa no chão",
+     "bruto": "cada parede presa no chão",
+     "ouro": [],
+     "ver": [
+      "ancoragem",
+      "terra"
+     ],
+     "t0": 16.083,
+     "t1": 17.506,
+     "palavras": [
+      {
+       "t": "cada",
+       "t0": 16.083,
+       "t1": 16.358
+      },
+      {
+       "t": "parede",
+       "t0": 16.358,
+       "t1": 16.732
+      },
+      {
+       "t": "presa",
+       "t0": 16.732,
+       "t1": 17.057
+      },
+      {
+       "t": "no",
+       "t0": 17.057,
+       "t1": 17.231
+      },
+      {
+       "t": "chão",
+       "t0": 17.231,
+       "t1": 17.506
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "texto": "Não basta apoiar tem que enterrar",
+   "t0": 17.806,
+   "t1": 19.737,
+   "dur": 1.931,
+   "pausa": 0.3,
+   "arquivo": "voz/C3.wav",
+   "pedacos": [
+    {
+     "texto": "Não basta apoiar",
+     "bruto": "Não basta apoiar",
+     "ouro": [],
+     "ver": [
+      "apoiar"
+     ],
+     "t0": 17.826,
+     "t1": 18.772,
+     "palavras": [
+      {
+       "t": "Não",
+       "t0": 17.826,
+       "t1": 18.041
+      },
+      {
+       "t": "basta",
+       "t0": 18.041,
+       "t1": 18.38
+      },
+      {
+       "t": "apoiar",
+       "t0": 18.38,
+       "t1": 18.772
+      }
+     ]
+    },
+    {
+     "texto": "tem que enterrar",
+     "bruto": "tem que *enterrar*",
+     "ouro": [
+      "enterrar"
+     ],
+     "ver": [
+      "enterrar"
+     ],
+     "t0": 18.772,
+     "t1": 19.737,
+     "palavras": [
+      {
+       "t": "tem",
+       "t0": 18.772,
+       "t1": 19.006
+      },
+      {
+       "t": "que",
+       "t0": 19.006,
+       "t1": 19.241
+      },
+      {
+       "t": "enterrar",
+       "t0": 19.241,
+       "t1": 19.737
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "texto": "Viga de aço a cada sessenta centímetros concreto armado trinta centímetros isso aguenta duzentos e cinquenta mil newtons",
+   "t0": 20.037,
+   "t1": 27.14,
+   "dur": 7.103,
+   "pausa": 0.35,
+   "arquivo": "voz/C4.wav",
+   "pedacos": [
+    {
+     "texto": "Viga de aço a cada sessenta centímetros",
+     "bruto": "Viga de aço a cada sessenta centímetros",
+     "ouro": [],
+     "ver": [
+      "vigas"
+     ],
+     "t0": 20.057,
+     "t1": 22.414,
+     "palavras": [
+      {
+       "t": "Viga",
+       "t0": 20.057,
+       "t1": 20.338
+      },
+      {
+       "t": "de",
+       "t0": 20.338,
+       "t1": 20.529
+      },
+      {
+       "t": "aço",
+       "t0": 20.529,
+       "t1": 20.775
+      },
+      {
+       "t": "a",
+       "t0": 20.775,
+       "t1": 20.911
+      },
+      {
+       "t": "cada",
+       "t0": 20.911,
+       "t1": 21.212
+      },
+      {
+       "t": "sessenta",
+       "t0": 21.212,
+       "t1": 21.731
+      },
+      {
+       "t": "centímetros",
+       "t0": 21.731,
+       "t1": 22.414
+      }
+     ]
+    },
+    {
+     "texto": "concreto armado trinta centímetros",
+     "bruto": "concreto armado trinta centímetros",
+     "ouro": [],
+     "ver": [
+      "concreto"
+     ],
+     "t0": 22.414,
+     "t1": 24.435,
+     "palavras": [
+      {
+       "t": "concreto",
+       "t0": 22.414,
+       "t1": 22.933
+      },
+      {
+       "t": "armado",
+       "t0": 22.933,
+       "t1": 23.343
+      },
+      {
+       "t": "trinta",
+       "t0": 23.343,
+       "t1": 23.752
+      },
+      {
+       "t": "centímetros",
+       "t0": 23.752,
+       "t1": 24.435
+      }
+     ]
+    },
+    {
+     "texto": "isso aguenta duzentos e cinquenta mil newtons",
+     "bruto": "isso aguenta *duzentos e cinquenta* mil newtons",
+     "ouro": [
+      "duzentos e cinquenta"
+     ],
+     "ver": [
+      "forca"
+     ],
+     "t0": 24.435,
+     "t1": 27.14,
+     "palavras": [
+      {
+       "t": "isso",
+       "t0": 24.435,
+       "t1": 24.736
+      },
+      {
+       "t": "aguenta",
+       "t0": 24.736,
+       "t1": 25.2
+      },
+      {
+       "t": "duzentos",
+       "t0": 25.2,
+       "t1": 25.719
+      },
+      {
+       "t": "e",
+       "t0": 25.719,
+       "t1": 25.856
+      },
+      {
+       "t": "cinquenta",
+       "t0": 25.856,
+       "t1": 26.43
+      },
+      {
+       "t": "mil",
+       "t0": 26.43,
+       "t1": 26.676
+      },
+      {
+       "t": "newtons",
+       "t0": 26.676,
+       "t1": 27.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D1",
+   "texto": "Regra dois: forma canto vivo rasga o vento arredondado desvia",
+   "t0": 27.49,
+   "t1": 31.076,
+   "dur": 3.586,
+   "pausa": 0.3,
+   "arquivo": "voz/D1.wav",
+   "pedacos": [
+    {
+     "texto": "Regra dois: forma",
+     "bruto": "Regra dois: *forma*",
+     "ouro": [
+      "forma"
+     ],
+     "ver": [
+      "forma"
+     ],
+     "t0": 27.51,
+     "t1": 28.625,
+     "palavras": [
+      {
+       "t": "Regra",
+       "t0": 27.51,
+       "t1": 27.825
+      },
+      {
+       "t": "dois:",
+       "t0": 27.825,
+       "t1": 28.29
+      },
+      {
+       "t": "forma",
+       "t0": 28.29,
+       "t1": 28.625
+      }
+     ]
+    },
+    {
+     "texto": "canto vivo rasga o vento",
+     "bruto": "canto vivo rasga o vento",
+     "ouro": [],
+     "ver": [
+      "cantoVivo"
+     ],
+     "t0": 28.625,
+     "t1": 30.044,
+     "palavras": [
+      {
+       "t": "canto",
+       "t0": 28.625,
+       "t1": 28.961
+      },
+      {
+       "t": "vivo",
+       "t0": 28.961,
+       "t1": 29.244
+      },
+      {
+       "t": "rasga",
+       "t0": 29.244,
+       "t1": 29.58
+      },
+      {
+       "t": "o",
+       "t0": 29.58,
+       "t1": 29.709
+      },
+      {
+       "t": "vento",
+       "t0": 29.709,
+       "t1": 30.044
+      }
+     ]
+    },
+    {
+     "texto": "arredondado desvia",
+     "bruto": "arredondado *desvia*",
+     "ouro": [
+      "desvia"
+     ],
+     "ver": [
+      "arredondado"
+     ],
+     "t0": 30.044,
+     "t1": 31.076,
+     "palavras": [
+      {
+       "t": "arredondado",
+       "t0": 30.044,
+       "t1": 30.689
+      },
+      {
+       "t": "desvia",
+       "t0": 30.689,
+       "t1": 31.076
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "texto": "Cúpula hemisférica pressão cai quarenta por cento",
+   "t0": 31.376,
+   "t1": 34.342,
+   "dur": 2.966,
+   "pausa": 0.3,
+   "arquivo": "voz/D2.wav",
+   "pedacos": [
+    {
+     "texto": "Cúpula hemisférica",
+     "bruto": "Cúpula hemisférica",
+     "ouro": [],
+     "ver": [
+      "cupula"
+     ],
+     "t0": 31.396,
+     "t1": 32.485,
+     "palavras": [
+      {
+       "t": "Cúpula",
+       "t0": 31.396,
+       "t1": 31.792
+      },
+      {
+       "t": "hemisférica",
+       "t0": 31.792,
+       "t1": 32.485
+      }
+     ]
+    },
+    {
+     "texto": "pressão cai quarenta por cento",
+     "bruto": "pressão cai quarenta por cento",
+     "ouro": [],
+     "ver": [
+      "pressao"
+     ],
+     "t0": 32.485,
+     "t1": 34.342,
+     "palavras": [
+      {
+       "t": "pressão",
+       "t0": 32.485,
+       "t1": 32.956
+      },
+      {
+       "t": "cai",
+       "t0": 32.956,
+       "t1": 33.206
+      },
+      {
+       "t": "quarenta",
+       "t0": 33.206,
+       "t1": 33.732
+      },
+      {
+       "t": "por",
+       "t0": 33.732,
+       "t1": 33.982
+      },
+      {
+       "t": "cento",
+       "t0": 33.982,
+       "t1": 34.342
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "texto": "Regra três: a porta o elo mais fraco",
+   "t0": 34.642,
+   "t1": 36.642,
+   "dur": 2,
+   "pausa": 0.35,
+   "arquivo": "voz/E1.wav",
+   "pedacos": [
+    {
+     "texto": "Regra três: a porta",
+     "bruto": "Regra três: a *porta*",
+     "ouro": [
+      "porta"
+     ],
+     "ver": [
+      "porta"
+     ],
+     "t0": 34.662,
+     "t1": 35.768,
+     "palavras": [
+      {
+       "t": "Regra",
+       "t0": 34.662,
+       "t1": 34.941
+      },
+      {
+       "t": "três:",
+       "t0": 34.941,
+       "t1": 35.355
+      },
+      {
+       "t": "a",
+       "t0": 35.355,
+       "t1": 35.47
+      },
+      {
+       "t": "porta",
+       "t0": 35.47,
+       "t1": 35.768
+      }
+     ]
+    },
+    {
+     "texto": "o elo mais fraco",
+     "bruto": "o elo mais fraco",
+     "ouro": [],
+     "ver": [
+      "porta"
+     ],
+     "t0": 35.768,
+     "t1": 36.642,
+     "palavras": [
+      {
+       "t": "o",
+       "t0": 35.768,
+       "t1": 35.883
+      },
+      {
+       "t": "elo",
+       "t0": 35.883,
+       "t1": 36.09
+      },
+      {
+       "t": "mais",
+       "t0": 36.09,
+       "t1": 36.343
+      },
+      {
+       "t": "fraco",
+       "t0": 36.343,
+       "t1": 36.642
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "texto": "Aço sólido três travas abre para fora",
+   "t0": 36.992,
+   "t1": 39.13,
+   "dur": 2.138,
+   "pausa": 0.3,
+   "arquivo": "voz/E2.wav",
+   "pedacos": [
+    {
+     "texto": "Aço sólido",
+     "bruto": "Aço sólido",
+     "ouro": [],
+     "ver": [
+      "aco"
+     ],
+     "t0": 37.012,
+     "t1": 37.61,
+     "palavras": [
+      {
+       "t": "Aço",
+       "t0": 37.012,
+       "t1": 37.224
+      },
+      {
+       "t": "sólido",
+       "t0": 37.224,
+       "t1": 37.61
+      }
+     ]
+    },
+    {
+     "texto": "três travas",
+     "bruto": "três travas",
+     "ouro": [],
+     "ver": [
+      "travas"
+     ],
+     "t0": 37.61,
+     "t1": 38.28,
+     "palavras": [
+      {
+       "t": "três",
+       "t0": 37.61,
+       "t1": 37.894
+      },
+      {
+       "t": "travas",
+       "t0": 37.894,
+       "t1": 38.28
+      }
+     ]
+    },
+    {
+     "texto": "abre para fora",
+     "bruto": "abre *para fora*",
+     "ouro": [
+      "para fora"
+     ],
+     "ver": [
+      "abreFora"
+     ],
+     "t0": 38.28,
+     "t1": 39.13,
+     "palavras": [
+      {
+       "t": "abre",
+       "t0": 38.28,
+       "t1": 38.563
+      },
+      {
+       "t": "para",
+       "t0": 38.563,
+       "t1": 38.847
+      },
+      {
+       "t": "fora",
+       "t0": 38.847,
+       "t1": 39.13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "texto": "Se abre pra dentro a pressão te tranca lá dentro",
+   "t0": 39.43,
+   "t1": 42.12,
+   "dur": 2.69,
+   "pausa": 0.3,
+   "arquivo": "voz/E3.wav",
+   "pedacos": [
+    {
+     "texto": "Se abre pra dentro",
+     "bruto": "Se abre pra dentro",
+     "ouro": [],
+     "ver": [
+      "abreDentro"
+     ],
+     "t0": 39.45,
+     "t1": 40.476,
+     "palavras": [
+      {
+       "t": "Se",
+       "t0": 39.45,
+       "t1": 39.604
+      },
+      {
+       "t": "abre",
+       "t0": 39.604,
+       "t1": 39.878
+      },
+      {
+       "t": "pra",
+       "t0": 39.878,
+       "t1": 40.103
+      },
+      {
+       "t": "dentro",
+       "t0": 40.103,
+       "t1": 40.476
+      }
+     ]
+    },
+    {
+     "texto": "a pressão te tranca lá dentro",
+     "bruto": "a pressão te tranca lá dentro",
+     "ouro": [],
+     "ver": [
+      "tranca"
+     ],
+     "t0": 40.476,
+     "t1": 42.12,
+     "palavras": [
+      {
+       "t": "a",
+       "t0": 40.476,
+       "t1": 40.601
+      },
+      {
+       "t": "pressão",
+       "t0": 40.601,
+       "t1": 41.024
+      },
+      {
+       "t": "te",
+       "t0": 41.024,
+       "t1": 41.198
+      },
+      {
+       "t": "tranca",
+       "t0": 41.198,
+       "t1": 41.572
+      },
+      {
+       "t": "lá",
+       "t0": 41.572,
+       "t1": 41.746
+      },
+      {
+       "t": "dentro",
+       "t0": 41.746,
+       "t1": 42.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "texto": "Agora o teste real cano de aço quinze quilos cem metros por segundo",
+   "t0": 42.42,
+   "t1": 46.213,
+   "dur": 3.793,
+   "pausa": 0.35,
+   "arquivo": "voz/F1.wav",
+   "pedacos": [
+    {
+     "texto": "Agora o teste real",
+     "bruto": "Agora o *teste real*",
+     "ouro": [
+      "teste real"
+     ],
+     "ver": [
+      "teste"
+     ],
+     "t0": 42.44,
+     "t1": 43.489,
+     "palavras": [
+      {
+       "t": "Agora",
+       "t0": 42.44,
+       "t1": 42.751
+      },
+      {
+       "t": "o",
+       "t0": 42.751,
+       "t1": 42.878
+      },
+      {
+       "t": "teste",
+       "t0": 42.878,
+       "t1": 43.209
+      },
+      {
+       "t": "real",
+       "t0": 43.209,
+       "t1": 43.489
+      }
+     ]
+    },
+    {
+     "texto": "cano de aço quinze quilos",
+     "bruto": "cano de aço quinze quilos",
+     "ouro": [],
+     "ver": [
+      "projetilTeste"
+     ],
+     "t0": 43.489,
+     "t1": 44.94,
+     "palavras": [
+      {
+       "t": "cano",
+       "t0": 43.489,
+       "t1": 43.769
+      },
+      {
+       "t": "de",
+       "t0": 43.769,
+       "t1": 43.947
+      },
+      {
+       "t": "aço",
+       "t0": 43.947,
+       "t1": 44.177
+      },
+      {
+       "t": "quinze",
+       "t0": 44.177,
+       "t1": 44.558
+      },
+      {
+       "t": "quilos",
+       "t0": 44.558,
+       "t1": 44.94
+      }
+     ]
+    },
+    {
+     "texto": "cem metros por segundo",
+     "bruto": "cem metros por segundo",
+     "ouro": [],
+     "ver": [
+      "impacto"
+     ],
+     "t0": 44.94,
+     "t1": 46.213,
+     "palavras": [
+      {
+       "t": "cem",
+       "t0": 44.94,
+       "t1": 45.169
+      },
+      {
+       "t": "metros",
+       "t0": 45.169,
+       "t1": 45.551
+      },
+      {
+       "t": "por",
+       "t0": 45.551,
+       "t1": 45.78
+      },
+      {
+       "t": "segundo",
+       "t0": 45.78,
+       "t1": 46.213
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "texto": "Equivale a EF5 a parede não fura",
+   "t0": 46.563,
+   "t1": 48.356,
+   "dur": 1.793,
+   "pausa": 0.3,
+   "arquivo": "voz/F2.wav",
+   "pedacos": [
+    {
+     "texto": "Equivale a EF5",
+     "bruto": "Equivale a EF5",
+     "ouro": [],
+     "ver": [
+      "escalaEF5"
+     ],
+     "t0": 46.583,
+     "t1": 47.374,
+     "palavras": [
+      {
+       "t": "Equivale",
+       "t0": 46.583,
+       "t1": 47.03
+      },
+      {
+       "t": "a",
+       "t0": 47.03,
+       "t1": 47.153
+      },
+      {
+       "t": "EF5",
+       "t0": 47.153,
+       "t1": 47.374
+      }
+     ]
+    },
+    {
+     "texto": "a parede não fura",
+     "bruto": "a parede *não fura*",
+     "ouro": [
+      "não fura"
+     ],
+     "ver": [
+      "semFuro"
+     ],
+     "t0": 47.374,
+     "t1": 48.356,
+     "palavras": [
+      {
+       "t": "a",
+       "t0": 47.374,
+       "t1": 47.496
+      },
+      {
+       "t": "parede",
+       "t0": 47.496,
+       "t1": 47.865
+      },
+      {
+       "t": "não",
+       "t0": 47.865,
+       "t1": 48.086
+      },
+      {
+       "t": "fura",
+       "t0": 48.086,
+       "t1": 48.356
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "texto": "Mas tem um detalhe ar não entra",
+   "t0": 48.656,
+   "t1": 50.38,
+   "dur": 1.724,
+   "pausa": 0.3,
+   "arquivo": "voz/G1.wav",
+   "pedacos": [
+    {
+     "texto": "Mas tem um detalhe",
+     "bruto": "Mas tem um detalhe",
+     "ouro": [],
+     "ver": [
+      "ventilacao"
+     ],
+     "t0": 48.676,
+     "t1": 49.676,
+     "palavras": [
+      {
+       "t": "Mas",
+       "t0": 48.676,
+       "t1": 48.875
+      },
+      {
+       "t": "tem",
+       "t0": 48.875,
+       "t1": 49.093
+      },
+      {
+       "t": "um",
+       "t0": 49.093,
+       "t1": 49.263
+      },
+      {
+       "t": "detalhe",
+       "t0": 49.263,
+       "t1": 49.676
+      }
+     ]
+    },
+    {
+     "texto": "ar não entra",
+     "bruto": "ar não entra",
+     "ouro": [],
+     "ver": [
+      "semAr"
+     ],
+     "t0": 49.676,
+     "t1": 50.38,
+     "palavras": [
+      {
+       "t": "ar",
+       "t0": 49.676,
+       "t1": 49.846
+      },
+      {
+       "t": "não",
+       "t0": 49.846,
+       "t1": 50.064
+      },
+      {
+       "t": "entra",
+       "t0": 50.064,
+       "t1": 50.38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "texto": "Ventilação com válvula de retenção pressão sobe ela fecha sozinha",
+   "t0": 50.68,
+   "t1": 54.542,
+   "dur": 3.862,
+   "pausa": 0.35,
+   "arquivo": "voz/G2.wav",
+   "pedacos": [
+    {
+     "texto": "Ventilação com válvula de retenção",
+     "bruto": "Ventilação com *válvula de retenção*",
+     "ouro": [
+      "válvula de retenção"
+     ],
+     "ver": [
+      "valvula"
+     ],
+     "t0": 50.7,
+     "t1": 52.72,
+     "palavras": [
+      {
+       "t": "Ventilação",
+       "t0": 50.7,
+       "t1": 51.306
+      },
+      {
+       "t": "com",
+       "t0": 51.306,
+       "t1": 51.55
+      },
+      {
+       "t": "válvula",
+       "t0": 51.55,
+       "t1": 52.013
+      },
+      {
+       "t": "de",
+       "t0": 52.013,
+       "t1": 52.203
+      },
+      {
+       "t": "retenção",
+       "t0": 52.203,
+       "t1": 52.72
+      }
+     ]
+    },
+    {
+     "texto": "pressão sobe",
+     "bruto": "pressão sobe",
+     "ouro": [],
+     "ver": [
+      "pressaoAlta"
+     ],
+     "t0": 52.72,
+     "t1": 53.481,
+     "palavras": [
+      {
+       "t": "pressão",
+       "t0": 52.72,
+       "t1": 53.182
+      },
+      {
+       "t": "sobe",
+       "t0": 53.182,
+       "t1": 53.481
+      }
+     ]
+    },
+    {
+     "texto": "ela fecha sozinha",
+     "bruto": "ela fecha sozinha",
+     "ouro": [],
+     "ver": [
+      "fechaValvula"
+     ],
+     "t0": 53.481,
+     "t1": 54.542,
+     "palavras": [
+      {
+       "t": "ela",
+       "t0": 53.481,
+       "t1": 53.726
+      },
+      {
+       "t": "fecha",
+       "t0": 53.726,
+       "t1": 54.08
+      },
+      {
+       "t": "sozinha",
+       "t0": 54.08,
+       "t1": 54.542
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "texto": "Sem eletricidade sem bomba só física",
+   "t0": 54.892,
+   "t1": 57.03,
+   "dur": 2.138,
+   "pausa": 0.3,
+   "arquivo": "voz/G3.wav",
+   "pedacos": [
+    {
+     "texto": "Sem eletricidade",
+     "bruto": "Sem eletricidade",
+     "ouro": [],
+     "ver": [
+      "semEnergia"
+     ],
+     "t0": 54.912,
+     "t1": 55.854,
+     "palavras": [
+      {
+       "t": "Sem",
+       "t0": 54.912,
+       "t1": 55.133
+      },
+      {
+       "t": "eletricidade",
+       "t0": 55.133,
+       "t1": 55.854
+      }
+     ]
+    },
+    {
+     "texto": "sem bomba",
+     "bruto": "sem bomba",
+     "ouro": [],
+     "ver": [
+      "semBomba"
+     ],
+     "t0": 55.854,
+     "t1": 56.442,
+     "palavras": [
+      {
+       "t": "sem",
+       "t0": 55.854,
+       "t1": 56.095
+      },
+      {
+       "t": "bomba",
+       "t0": 56.095,
+       "t1": 56.442
+      }
+     ]
+    },
+    {
+     "texto": "só física",
+     "bruto": "só física",
+     "ouro": [],
+     "ver": [
+      "fisica"
+     ],
+     "t0": 56.442,
+     "t1": 57.03,
+     "palavras": [
+      {
+       "t": "só",
+       "t0": 56.442,
+       "t1": 56.629
+      },
+      {
+       "t": "física",
+       "t0": 56.629,
+       "t1": 57.03
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "texto": "Três regras ancoragem forma porta",
+   "t0": 57.33,
+   "t1": 59.33,
+   "dur": 2,
+   "pausa": 0.25,
+   "arquivo": "voz/H1.wav",
+   "pedacos": [
+    {
+     "texto": "Três regras",
+     "bruto": "Três regras",
+     "ouro": [],
+     "ver": [
+      "regra1",
+      "regra2",
+      "regra3"
+     ],
+     "t0": 57.35,
+     "t1": 58.042,
+     "palavras": [
+      {
+       "t": "Três",
+       "t0": 57.35,
+       "t1": 57.631
+      },
+      {
+       "t": "regras",
+       "t0": 57.631,
+       "t1": 58.042
+      }
+     ]
+    },
+    {
+     "texto": "ancoragem",
+     "bruto": "ancoragem",
+     "ouro": [],
+     "ver": [
+      "ancoragem"
+     ],
+     "t0": 58.042,
+     "t1": 58.618,
+     "palavras": [
+      {
+       "t": "ancoragem",
+       "t0": 58.042,
+       "t1": 58.618
+      }
+     ]
+    },
+    {
+     "texto": "forma",
+     "bruto": "forma",
+     "ouro": [],
+     "ver": [
+      "forma"
+     ],
+     "t0": 58.618,
+     "t1": 58.974,
+     "palavras": [
+      {
+       "t": "forma",
+       "t0": 58.618,
+       "t1": 58.974
+      }
+     ]
+    },
+    {
+     "texto": "porta",
+     "bruto": "porta",
+     "ouro": [],
+     "ver": [
+      "porta"
+     ],
+     "t0": 58.974,
+     "t1": 59.33,
+     "palavras": [
+      {
+       "t": "porta",
+       "t0": 58.974,
+       "t1": 59.33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q1",
+   "texto": "E a sua casa aguentaria o teste?",
+   "t0": 59.58,
+   "t1": 61.373,
+   "dur": 1.793,
+   "pausa": 0.2,
+   "arquivo": "voz/Q1.wav",
+   "pedacos": [
+    {
+     "texto": "E a sua casa",
+     "bruto": "E a sua casa",
+     "ouro": [],
+     "ver": [
+      "terra",
+      "casa"
+     ],
+     "t0": 59.6,
+     "t1": 60.27,
+     "palavras": [
+      {
+       "t": "E",
+       "t0": 59.6,
+       "t1": 59.695
+      },
+      {
+       "t": "a",
+       "t0": 59.695,
+       "t1": 59.81
+      },
+      {
+       "t": "sua",
+       "t0": 59.81,
+       "t1": 60.017
+      },
+      {
+       "t": "casa",
+       "t0": 60.017,
+       "t1": 60.27
+      }
+     ]
+    },
+    {
+     "texto": "aguentaria o teste?",
+     "bruto": "aguentaria o teste?",
+     "ouro": [],
+     "ver": [
+      "projetilTeste"
+     ],
+     "t0": 60.27,
+     "t1": 61.373,
+     "palavras": [
+      {
+       "t": "aguentaria",
+       "t0": 60.27,
+       "t1": 60.798
+      },
+      {
+       "t": "o",
+       "t0": 60.798,
+       "t1": 60.913
+      },
+      {
+       "t": "teste?",
+       "t0": 60.913,
+       "t1": 61.373
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "voz": "final"
+}
