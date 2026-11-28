@@ -23,15 +23,12 @@ on:
 jobs:
   render:
     name: Render Video
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     
     env:
-      # Skip interactive prompts
       CI: 'true'
-      # Use project-local copies of ffmpeg and chromium (don't use system ones)
       ESTUDIO_IGNORAR: 'ffmpeg,chrome'
-      # Normal priority for CI
       ESTUDIO_PRIORIDADE: 'normal'
     
     steps:
@@ -66,7 +63,7 @@ jobs:
             libcairo2 \
             libatspi2.0-0
       
-      - name: Install project dependencies (npm run preparar -- --sim)
+      - name: Install project dependencies
         run: npm run preparar -- --sim
       
       - name: Verify setup (doctor)
