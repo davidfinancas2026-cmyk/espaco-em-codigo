@@ -1,0 +1,109 @@
+name: Render Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'Project name (folder inside estudio/espaco/projetos/)'
+        required: true
+        type: string
+      stage:
+        description: 'Render stage: rascunho (draft) or final'
+        required: true
+        type: choice
+        options:
+          - rascunho
+          - final
+      video_name:
+        description: 'Output video filename (without extension)'
+        required: false
+        type: string
+        default: 'video'
+
+jobs:
+  render:
+    name: Render Video
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    
+    env:
+      # Skip interactive prompts
+      CI: 'true'
+      # Use project-local copies of ffmpeg and chromium (don't use system ones)
+      ESTUDIO_IGNORAR: 'ffmpeg,chrome'
+      # Normal priority for CI
+      ESTUDIO_PRIORIDADE: 'normal'
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: 'estudio/motor3d/package-lock.json'
+      
+      - name: Install system dependencies for Playwright/Chromium
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            libnss3 \
+            libnspr4 \
+            libatk1.0-0 \
+            libatk-bridge2.0-0 \
+            libcups2 \
+            libdrm2 \
+            libxkbcommon0 \
+            libxcomposite1 \
+            libxdamage1 \
+            libxfixes3 \
+            libxrandr2 \
+            libgbm1 \
+            libasound2 \
+            libpango-1.0-0 \
+            libcairo2 \
+            libatspi2.0-0
+      
+      - name: Install project dependencies (npm run preparar -- --sim)
+        run: npm run preparar -- --sim
+      
+      - name: Verify setup (doctor)
+        run: npm run doctor
+      
+      - name: Render video (rascunho)
+        if: github.event.inputs.stage == 'rascunho'
+        run: npm run video -- rascunho "${{ github.event.inputs.project }}"
+      
+      - name: Render video (final)
+        if: github.event.inputs.stage == 'final'
+        run: npm run video -- final "${{ github.event.inputs.project }}"
+      
+      - name: Upload rascunho artifact
+        if: github.event.inputs.stage == 'rascunho'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-rascunho-${{ github.event.inputs.video_name }}
+          path: |
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/saida/rascunho.mp4
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/saida/folha.jpg
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/CONFERENCIA.md
+          retention-days: 7
+      
+      - name: Upload final artifact
+        if: github.event.inputs.stage == 'final'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-final-${{ github.event.inputs.video_name }}
+          path: |
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/entrega/*.mp4
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/entrega/roteiro.json
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/entrega/CONFERENCIA.md
+            estudio/espaco/projetos/${{ github.event.inputs.project }}/entrega/folha.jpg
+          retention-days: 30
+      
+      - name: List output files
+        run: |
+          echo "=== Project folder ==="
+          find estudio/espaco/projetos/${{ github.event.inputs.project }} -type f \( -name "*.mp4" -o -name "*.jpg" -o -name "*.md" \) | head -20
